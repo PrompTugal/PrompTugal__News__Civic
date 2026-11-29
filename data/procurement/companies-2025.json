@@ -3924,7 +3924,7 @@
    "id": "12067741",
    "council": "tavira",
    "buyer": "507236335",
-   "object": "Aquisição de Serviços de reparação da viatura pesada AQ-91-TO",
+   "object": "Aquisição de Serviços de reparação da viatura pesada [matrícula]",
    "type": [
     "Aquisição de serviços"
    ],
@@ -5483,7 +5483,7 @@
    "id": "11952915",
    "council": "tavira",
    "buyer": "507236335",
-   "object": "Aquisição de Serviços de Revisão geral da viatura 33-86-II",
+   "object": "Aquisição de Serviços de Revisão geral da viatura [matrícula]",
    "type": [
     "Aquisição de serviços"
    ],
@@ -7344,7 +7344,7 @@
    "id": "11866470",
    "council": "portimao",
    "buyer": "505322730",
-   "object": "AQUISIÇÃO DE PLACA GUIA OLYMPUS (1 UN) PARA VIATURA RSU (49-SM-08)",
+   "object": "AQUISIÇÃO DE PLACA GUIA OLYMPUS (1 UN) PARA VIATURA RSU ([matrícula])",
    "type": [
     "Aquisição de bens móveis"
    ],
@@ -15155,7 +15155,7 @@
    "id": "11646427",
    "council": "portimao",
    "buyer": "505322730",
-   "object": "Aquisição de pala de compactação (1 un) para viatura RSU - 49-SM-06",
+   "object": "Aquisição de pala de compactação (1 un) para viatura RSU - [matrícula]",
    "type": [
     "Aquisição de bens móveis"
    ],
@@ -15818,7 +15818,7 @@
    "id": "11629311",
    "council": "loule",
    "buyer": "504915266",
-   "object": "O objeto do procedimento PPC20/2025_BS/DGU compreende a aquisição de serviços de mecânica especializados para a reparação da superestrutura do veículo de recolha de RSU, matrícula 86-AG-95, marca MAN, bem como os trabalhos de reparação de equipamento compactador, conforme peças do procedimento",
+   "object": "O objeto do procedimento PPC20/2025_BS/DGU compreende a aquisição de serviços de mecânica especializados para a reparação da superestrutura do veículo de recolha de RSU, matrícula [matrícula], marca MAN, bem como os trabalhos de reparação de equipamento compactador, conforme peças do procedimento",
    "type": [
     "Aquisição de serviços"
    ],
@@ -15857,7 +15857,7 @@
    "id": "11629483",
    "council": "loule",
    "buyer": "504915266",
-   "object": "O objeto do procedimento PPC24/2025_BS/DGU compreende a aquisição de motor e serviços especializados de mecânica para a respetiva substituição em veículo ligeiro de mercadoria de recolha de RSU, matrícula AT-86-MD, marca IVECO, conforme peças do procedimento.",
+   "object": "O objeto do procedimento PPC24/2025_BS/DGU compreende a aquisição de motor e serviços especializados de mecânica para a respetiva substituição em veículo ligeiro de mercadoria de recolha de RSU, matrícula [matrícula], marca IVECO, conforme peças do procedimento.",
    "type": [
     "Aquisição de serviços"
    ],
@@ -16602,7 +16602,7 @@
    "id": "11618384",
    "council": "portimao",
    "buyer": "505322730",
-   "object": "AD 005/2025 - Prestação de serviços de reparação da viatura AG-02-HJ",
+   "object": "AD 005/2025 - Prestação de serviços de reparação da viatura [matrícula]",
    "type": [
     "Aquisição de serviços"
    ],
@@ -17462,7 +17462,7 @@
    "id": "11592092",
    "council": "tavira",
    "buyer": "507236335",
-   "object": "Aquisição de Serviços de Reabilitação da Viatura 66-79-XM",
+   "object": "Aquisição de Serviços de Reabilitação da Viatura [matrícula]",
    "type": [
     "Aquisição de serviços"
    ],
@@ -21655,7 +21655,7 @@
    "id": "11461304",
    "council": "tavira",
    "buyer": "507236335",
-   "object": "Aquisição de Serviços de Reabilitação da Viatura Pesada 04-GG-38",
+   "object": "Aquisição de Serviços de Reabilitação da Viatura Pesada [matrícula]",
    "type": [
     "Aquisição de serviços"
    ],
@@ -22904,7 +22904,7 @@
    "id": "11406913",
    "council": "loule",
    "buyer": "504915266",
-   "object": "O objeto do procedimento PPC19/2025_BS/DGU compreende a aquisição de serviços de mecânica especializados para a reparação da superestrutura do veículo de recolha de RSU, matrícula 16-VF-79, marca MAN, conforme peças do procedimento",
+   "object": "O objeto do procedimento PPC19/2025_BS/DGU compreende a aquisição de serviços de mecânica especializados para a reparação da superestrutura do veículo de recolha de RSU, matrícula [matrícula], marca MAN, conforme peças do procedimento",
    "type": [
     "Concessão de serviços públicos"
    ],
