@@ -2,8 +2,8 @@
  "source": {
   "title": "Contratos Públicos - Portal Base - IMPIC (open data on dados.gov.pt)",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-  "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261122-100620-185121fb/contratos2026.zip",
-  "read_on": "2026-11-26",
+  "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100608-43775856/contratos2026.zip",
+  "read_on": "2026-11-29",
   "licence": "other-pd (as published on dados.gov.pt)",
   "license": {
    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
@@ -13,7 +13,7 @@
  },
  "buyers": {
   "503830704": {
-   "name": "Infraquinta, E.M.",
+   "name": "Infraquinta - Empresa de Infraestruturas da Quinta do Lago, EM",
    "nif": "503830704",
    "council": "loule"
   },
@@ -33,7 +33,7 @@
    "council": "olhao"
   },
   "504915266": {
-   "name": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
+   "name": "Inframoura, E.M.",
    "nif": "504915266",
    "council": "loule"
   },
@@ -53,7 +53,7 @@
    "council": "faro"
   },
   "507236335": {
-   "name": "Taviraverde, Empresa Municipal de Ambiente, E.M.",
+   "name": "Taviraverde - Empresa Municipal de Ambiente, EM",
    "nif": "507236335",
    "council": "tavira"
   },
@@ -78,7 +78,7 @@
    "council": "faro"
   }
  },
- "count": 713,
+ "count": 736,
  "contracts": [
   {
    "id": "15970823",
@@ -2708,14 +2708,14 @@
    "procedure": "Concurso público",
    "suppliers": [
     {
-     "nif": "513797874",
-     "name": "Paviwater, Unipessoal Lda",
+     "nif": "502382252",
+     "name": "Hidralgar - Equipamentos Eletromecânicos, S.A",
      "country": "PRT",
      "sme": "Sim"
     },
     {
-     "nif": "502382252",
-     "name": "Hidralgar - Equipamentos Eletromecânicos, S.A",
+     "nif": "513797874",
+     "name": "Paviwater, Unipessoal Lda",
      "country": "PRT",
      "sme": "Sim"
     }
@@ -4171,7 +4171,7 @@
     "Portugal, Faro, Faro"
    ],
    "legal_basis": "Artigo 20.º, n.º 1, alínea a) do Código dos Contratos Públicos",
-   "bids": null,
+   "bids": 16,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15786074",
    "license": {
     "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
@@ -5269,7 +5269,7 @@
     "Portugal, Faro, Faro"
    ],
    "legal_basis": "Artigo 19.º, alínea b) do Código dos Contratos Públicos",
-   "bids": null,
+   "bids": 5,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15721772",
    "license": {
     "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
@@ -19762,14 +19762,14 @@
    "procedure": "Ao abrigo de acordo-quadro (art.º 259.º)",
    "suppliers": [
     {
-     "nif": "510728189",
-     "name": "Claranet Soutions, S.A.",
+     "nif": "503412031",
+     "name": "Claranet II Portugal, S.A.",
      "country": "PRT",
      "sme": null
     },
     {
-     "nif": "503412031",
-     "name": "Claranet II Portugal, S.A.",
+     "nif": "510728189",
+     "name": "Claranet Soutions, S.A.",
      "country": "PRT",
      "sme": null
     }
@@ -27837,6 +27837,903 @@
    "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
    "bids": null,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12440762",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16007513",
+   "council": "olhao",
+   "buyer": "509680780",
+   "object": "o fornecimento contínuo de materiais para manutenção e remodelação das redes de abastecimento de água e saneamento",
+   "type": [
+    "Aquisição de bens móveis"
+   ],
+   "procedure": "Consulta Prévia",
+   "suppliers": [
+    {
+     "nif": "500384436",
+     "name": "Mendes & Irmãos, S.A",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 74950,
+   "base_price": 74950,
+   "published": "2026-11-27",
+   "signed": "2026-11-26",
+   "cpv": [
+    {
+     "id": "44115210-4",
+     "desc": "Materiais para canalização"
+    }
+   ],
+   "place": [
+    "Portugal"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea c) do Código dos Contratos Públicos",
+   "bids": 2,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16007513",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16007611",
+   "council": "loule",
+   "buyer": "503830704",
+   "object": "Aquisição de serviços para o desenvolvimento e implementação de solução de Chatbot com Inteligência Artificial e Plataforma de Formulários Eletrónicos no site da Infraquinta (Proc. Ref.ª AD SER 018/OUT/2026)",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "504511270",
+     "name": "DATAGATE, DESENVOLVIMENTO SOLUÇÕES INFORMÁTICAS, LDA.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 10695,
+   "base_price": 10695,
+   "published": "2026-11-27",
+   "signed": "2026-11-27",
+   "cpv": [
+    {
+     "id": "72212220-7",
+     "desc": "Serviços de desenvolvimento de software para Internet e intranet"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Loulé"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16007611",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16008124",
+   "council": "loule",
+   "buyer": "503830704",
+   "object": "Empreitada de Requalificação de Infraestruturas Rodoviárias – Saneamento e Proteção de Raízes nas Ruas Mira e Álamo (Proc. ref.ª AD EMP 001/OUT/2026)",
+   "type": [
+    "Empreitadas de obras públicas"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "500177295",
+     "name": "Manuel António & Jorge Almeida - Construções, S.A.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 60250.32,
+   "base_price": 60250.33,
+   "published": "2026-11-27",
+   "signed": "2026-11-26",
+   "cpv": [
+    {
+     "id": "45233200-1",
+     "desc": "Obras diversas de pavimentação"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Loulé"
+   ],
+   "legal_basis": "Artigo 19.º, alínea d) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16008124",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16008248",
+   "council": "loule",
+   "buyer": "503830704",
+   "object": "Empreitada de Requalificação da Infraestrutura Rodoviária do Caminho do Lírio, na Quinta do Lago (Proc. Ref.ª AD EMP 002/OUT/2026)",
+   "type": [
+    "Empreitadas de obras públicas"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "500649340",
+     "name": "José de Sousa Barra & Filhos, Lda",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 89308.61,
+   "base_price": 91696.6,
+   "published": "2026-11-27",
+   "signed": "2026-11-26",
+   "cpv": [
+    {
+     "id": "45233200-1",
+     "desc": "Obras diversas de pavimentação"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Loulé"
+   ],
+   "legal_basis": "Artigo 19.º, alínea d) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16008248",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15998927",
+   "council": "vila-real-de-santo-antonio",
+   "buyer": "508160570",
+   "object": "Prestação de serviços de assessoria jurídica no âmbito do processo de liquidação da VRSA SGU",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "519141490",
+     "name": "(name withheld)",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 3750,
+   "base_price": 3750,
+   "published": "2026-11-26",
+   "signed": "2026-11-24",
+   "cpv": [
+    {
+     "id": "79100000-5",
+     "desc": "Serviços jurídicos"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Vila Real Sto Antonio"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15998927",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16005893",
+   "council": "loule",
+   "buyer": "503830704",
+   "object": "Aquisição de serviços de comunicações fixas e móveis de voz e dados, incluindo acesso à Internet, correspondente ao Lote 1 – Serviços Principais de Comunicações do procedimento ref.ª CP SER 002/SET/2026.",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Concurso público",
+   "suppliers": [
+    {
+     "nif": "502604751",
+     "name": "NOS Comunicações, S.A.",
+     "country": "PRT",
+     "sme": null
+    }
+   ],
+   "price": 23382,
+   "base_price": 68000,
+   "published": "2026-11-26",
+   "signed": "2026-11-26",
+   "cpv": [
+    {
+     "id": "64200000-8",
+     "desc": "Serviços de telecomunicações"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Loulé"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea b) do Código dos Contratos Públicos",
+   "bids": 3,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16005893",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15993048",
+   "council": "olhao",
+   "buyer": "504667521",
+   "object": "AD_37/2026: Ajuste direto para aquisição de serviços de eletricidade no parque habitacional",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "513546260",
+     "name": "Impactofólio, Lda.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 19990,
+   "base_price": 19990,
+   "published": "2026-11-25",
+   "signed": "2026-11-24",
+   "cpv": [
+    {
+     "id": "50532400-7",
+     "desc": "Serviços de reparação e manutenção de equipamento de distribuição eléctrica"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Olhão"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15993048",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15986946",
+   "council": "tavira",
+   "buyer": "507236335",
+   "object": "Renovação do Contrato de Manutenção do ERP AIRC de 2027",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "501378669",
+     "name": "AIRC - Associação de Informática da Região Centro",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 16204,
+   "base_price": 16500,
+   "published": "2026-11-24",
+   "signed": "2026-11-05",
+   "cpv": [
+    {
+     "id": "72610000-9",
+     "desc": "Serviços de assistência informática"
+    }
+   ],
+   "place": [
+    "Portugal"
+   ],
+   "legal_basis": "Artigo 24.º, n.º 1, alínea e), subalínea iii) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986946",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15987594",
+   "council": "faro",
+   "buyer": "504497782",
+   "object": "Aquisição de serviços de publicidade televisiva para divulgação do Festival F 2026",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "502801034",
+     "name": "MEDIALIVRE, S.A",
+     "country": "PRT",
+     "sme": null
+    }
+   ],
+   "price": 10396.4,
+   "base_price": 10396.4,
+   "published": "2026-11-24",
+   "signed": "2026-09-02",
+   "cpv": [
+    {
+     "id": "79340000-9",
+     "desc": "Serviços de publicidade e marketing"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Faro"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15987594",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15988018",
+   "council": "portimao",
+   "buyer": "505322730",
+   "object": "Aquisição de serviço para substituição de filtro de partículas da viatura [matrícula]",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "500117500",
+     "name": "FIAAL - Fomento Industrial e Agrícola do Algarve, Lda.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 2237.97,
+   "base_price": 2237.97,
+   "published": "2026-11-24",
+   "signed": "2026-11-23",
+   "cpv": [
+    {
+     "id": "50112100-4",
+     "desc": "Serviços de reparação de automóveis"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Portimão"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15988018",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15988647",
+   "council": "faro",
+   "buyer": "507142217",
+   "object": "Aquisição de uma viatura 100% elétrica",
+   "type": [
+    "Aquisição de bens móveis"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "500117500",
+     "name": "FIAAL - Fomento Industrial e Agrícola do Algarve, Lda.",
+     "country": "PRT",
+     "sme": null
+    }
+   ],
+   "price": 18803.99,
+   "base_price": 18903.99,
+   "published": "2026-11-24",
+   "signed": "2026-11-04",
+   "cpv": [
+    {
+     "id": "34144900-7",
+     "desc": "Veículos eléctricos"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Faro"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15988647",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15989049",
+   "council": "olhao",
+   "buyer": "504667521",
+   "object": "Aquisição de brinquedos no âmbito da Festa de Natal de 2026",
+   "type": [
+    "Aquisição de bens móveis"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "502816457",
+     "name": "prg retail group portugal lda",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 8628.01,
+   "base_price": 8628.01,
+   "published": "2026-11-24",
+   "signed": "2026-11-24",
+   "cpv": [
+    {
+     "id": "37520000-9",
+     "desc": "Brinquedos"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Olhão"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15989049",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15989168",
+   "council": "loule",
+   "buyer": "504915266",
+   "object": "O procedimento tem por objeto a aquisição de serviços de manutenção e reparação de veículos das marcas IVECO, ISUZU, FIAT, NISSAN e CITROEN, nos termos do disposto nas peças do procedimento.",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "507114540",
+     "name": "MSCAR - Comércio de Automóveis S. A.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 50000,
+   "base_price": 50000,
+   "published": "2026-11-24",
+   "signed": "2026-11-20",
+   "cpv": [
+    {
+     "id": "50110000-9",
+     "desc": "Serviços de reparação e manutenção de veículos e equipamento afim"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Loulé"
+   ],
+   "legal_basis": "Artigo 24.º, n.º 1, alínea e), subalínea ii) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15989168",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15989253",
+   "council": "faro",
+   "buyer": "504497782",
+   "object": "Aquisição contínua de capsulas de café e descafeinado, copos descartáveis e açúcar em saquetas individuais para os escritórios e para os eventos organizados ou promovidos pela Ambifaro, incluindo disponibilização de máquinas e assistência técnica",
+   "type": [
+    "Aquisição de bens móveis"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "503919195",
+     "name": "Moedogarve distribuição automática Lda",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 18000,
+   "base_price": 18000,
+   "published": "2026-11-24",
+   "signed": "2026-11-10",
+   "cpv": [
+    {
+     "id": "15861000-1",
+     "desc": "Café"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Faro"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15989253",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15989293",
+   "council": "loule",
+   "buyer": "504915266",
+   "object": "O procedimento por objeto a prestação de serviços especializados de consultadoria e assessoria jurídica, compreendendo a prestação de apoio técnico-jurídico nas áreas de atividade da Inframoura, conforme peças do procedimento.",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "980729181",
+     "name": "ANDERSEN TAX & LEGAL IBERIA SLP - SUCURSAL EM PORTUGAL",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 19500,
+   "base_price": 19500,
+   "published": "2026-11-24",
+   "signed": "2026-11-20",
+   "cpv": [
+    {
+     "id": "79100000-5",
+     "desc": "Serviços jurídicos"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Loulé"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15989293",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15990336",
+   "council": "faro",
+   "buyer": "504497782",
+   "object": "Aquisição de serviços de recolha, transporte, tratamento e depósito de valores para a Ambifaro- Gestão de Equipamentos Municipais, E. M., em regime de prestação contínua.",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Consulta Prévia",
+   "suppliers": [
+    {
+     "nif": "503125873",
+     "name": "Trablisa ESEGUR - Serviços de Segurança, S.A.",
+     "country": "PRT",
+     "sme": null
+    }
+   ],
+   "price": 40000,
+   "base_price": 40000,
+   "published": "2026-11-24",
+   "signed": "2026-08-28",
+   "cpv": [
+    {
+     "id": "79710000-4",
+     "desc": "Serviços de segurança"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Faro"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea c) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15990336",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15990446",
+   "council": "loule",
+   "buyer": "503830704",
+   "object": "Aquisição de serviços para iluminação decorativa na quadra natalícia do ano de 2026 (Proc. ref.ª AD SER 021/NOV/2026)",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "504941399",
+     "name": "Humberto Rodrigues Iluminações Uni pessoal Lda",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 28500,
+   "base_price": 28500,
+   "published": "2026-11-24",
+   "signed": "2026-11-24",
+   "cpv": [
+    {
+     "id": "71318100-1",
+     "desc": "Serviços de iluminação natural e artificial"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Loulé"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15990446",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15985441",
+   "council": "faro",
+   "buyer": "600086305",
+   "object": "APRESENTAÇÃO DO ESPETÁCULO \"RASTRO\"",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "519253302",
+     "name": "FACHADAS E FANFARRAS ASSOCIAÇÃO",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 10000,
+   "base_price": 10000,
+   "published": "2026-11-23",
+   "signed": "2026-11-20",
+   "cpv": [
+    {
+     "id": "92000000-1",
+     "desc": "Serviços recreativos, culturais e desportivos"
+    }
+   ],
+   "place": [
+    "Portugal"
+   ],
+   "legal_basis": "Artigo 24.º, n.º 1, alínea e), subalínea i) do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15985441",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15986109",
+   "council": "tavira",
+   "buyer": "507236335",
+   "object": "Aquisição de Serviços de Reparação da Viatura [matrícula]",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "504887084",
+     "name": "Scangarv Manutenção e Reparação de Veiculos Pesados Lda",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 6846.44,
+   "base_price": 7000,
+   "published": "2026-11-23",
+   "signed": "2026-11-11",
+   "cpv": [
+    {
+     "id": "50114000-7",
+     "desc": "Serviços de reparação e manutenção de camiões"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Tavira"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986109",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15986338",
+   "council": "tavira",
+   "buyer": "507236335",
+   "object": "Aquisição de Peças, Acessórios e Serviços de reparação/manutenção dos equipamentos - BUCHER",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "507444906",
+     "name": "Resitul - Equipamentos, Serviços e Tecnologias Ambientais, Unipessoal Lda",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 40000,
+   "base_price": 40000,
+   "published": "2026-11-23",
+   "signed": "2026-11-10",
+   "cpv": [
+    {
+     "id": "50116000-1",
+     "desc": "Serviços de manutenção e reparação relacionados com peças específicas para veículos"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Tavira"
+   ],
+   "legal_basis": "Artigo 24.º, n.º 1, alínea e), subalínea ii) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986338",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15986439",
+   "council": "tavira",
+   "buyer": "507236335",
+   "object": "Aquisição de Serviços de Renting",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "502167610",
+     "name": "Leaseplan Portugal – Comércio e Aluguer de Automóveis e Equipamentos, Lda.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 26148.36,
+   "base_price": 28000,
+   "published": "2026-11-23",
+   "signed": "2026-11-17",
+   "cpv": [
+    {
+     "id": "50111100-7",
+     "desc": "Serviços de gestão de frotas de veículos"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Tavira"
+   ],
+   "legal_basis": "Artigo 26.º, n.º 1, alínea a) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986439",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15986585",
+   "council": "tavira",
+   "buyer": "507236335",
+   "object": "Estudo Prévio para a construção da rede de abastecimento de água - Eirões",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Setores especiais – isenção parte II",
+   "suppliers": [
+    {
+     "nif": "514724366",
+     "name": "Ecoserviços Group, Lda",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 4100,
+   "base_price": 4100,
+   "published": "2026-11-23",
+   "signed": "2026-11-05",
+   "cpv": [
+    {
+     "id": "71242000-6",
+     "desc": "Preparação de projecto e concepção, estimativa de custos"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Tavira"
+   ],
+   "legal_basis": "Artigo 11º do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986585",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "15986632",
+   "council": "tavira",
+   "buyer": "507236335",
+   "object": "Aquisição de Serviços de Auditoria em Qualidade e Segurança",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Ajuste Direto Regime Geral",
+   "suppliers": [
+    {
+     "nif": "513177337",
+     "name": "Consequência II - Consultoria de Gestão, Lda.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 19990,
+   "base_price": 19990,
+   "published": "2026-11-23",
+   "signed": "2026-10-08",
+   "cpv": [
+    {
+     "id": "79212200-5",
+     "desc": "Serviços de auditoria interna"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Tavira"
+   ],
+   "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
+   "bids": null,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15986632",
    "license": {
     "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",

@@ -3,11 +3,11 @@
   "title": "Contratos Públicos - Portal Base - IMPIC: Modificações Contratuais, joined to the councils' contracts (open data on dados.gov.pt)",
   "changes_dataset": "https://dados.gov.pt/pt/datasets/668d65dbcb1b953e80198435/",
   "changes_resource": [
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026/20261122-100944-09b30d4b/modcontrats2025.json",
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026/20261122-100943-d205e81a/modcontrats2026.json"
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026/20261129-100930-cc20f8ea/modcontrats2025.json",
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-modificacoes-contratuais-de-2012-a-2026/20261129-100929-28cb35fc/modcontrats2026.json"
   ],
   "contracts_dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-  "read_on": "2026-11-26",
+  "read_on": "2026-11-29",
   "licence": "other-pd (as published on dados.gov.pt)",
   "covers": "contracts of the 16 Algarve councils published in 2025 and 2026 (data/procurement/base-2025.json and base-2026.json)"
  },
@@ -16,8 +16,168 @@
   "url": "https://dados.gov.pt/pt/datasets/668d65dbcb1b953e80198435/",
   "id": "other-pd"
  },
- "count": 369,
+ "count": 373,
  "contracts": [
+  {
+   "id": "11335338",
+   "council": "olhao",
+   "published": "2025-04-08",
+   "signed": "2025-04-03",
+   "procedure": "Concurso público",
+   "price": 239999.36,
+   "base_price": 300000,
+   "term_days": 60,
+   "changes": [
+    {
+     "date": "2026-11-26",
+     "published": "2026-11-27",
+     "basis": "Trabalhos a menos (Art. 379.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 239399.36,
+     "term_days_after": 60
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 239399.36,
+   "term_days_last": 60,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11335338"
+  },
+  {
+   "id": "11367988",
+   "council": "olhao",
+   "published": "2025-04-23",
+   "signed": "2025-04-14",
+   "procedure": "Concurso público",
+   "price": 7334064.91,
+   "base_price": 7500000,
+   "term_days": 450,
+   "changes": [
+    {
+     "date": "2025-04-23",
+     "published": "2025-04-23",
+     "basis": "Alteração anormal e imprevisível das circunstâncias (Art. 312.º, al. a) do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 7334064.91,
+     "term_days_after": 516
+    },
+    {
+     "date": "2025-08-28",
+     "published": "2025-09-09",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 7345468.05,
+     "term_days_after": 516
+    },
+    {
+     "date": "2026-02-20",
+     "published": "2026-02-23",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 7348904.42,
+     "term_days_after": 516
+    },
+    {
+     "date": "2026-08-26",
+     "published": "2026-08-28",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 7391050.34,
+     "term_days_after": 516
+    },
+    {
+     "date": "2026-11-26",
+     "published": "2026-11-27",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 7491035.78,
+     "term_days_after": 516
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 7491035.78,
+   "term_days_last": 516,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11367988"
+  },
+  {
+   "id": "11131867",
+   "council": "lagos",
+   "published": "2025-01-06",
+   "signed": "2025-01-02",
+   "procedure": "Concurso limitado por prévia qualificação simplificado",
+   "price": 4619989.58,
+   "base_price": 5000000,
+   "term_days": 365,
+   "changes": [
+    {
+     "date": "2025-10-29",
+     "published": "2025-10-31",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 4759598.26,
+     "term_days_after": 499
+    },
+    {
+     "date": "2026-02-27",
+     "published": "2026-03-03",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 4805927.3,
+     "term_days_after": 499
+    },
+    {
+     "date": "2026-04-24",
+     "published": "2026-04-27",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 4850650.62,
+     "term_days_after": 499
+    },
+    {
+     "date": "2026-07-10",
+     "published": "2026-07-15",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 4883439.68,
+     "term_days_after": 499
+    },
+    {
+     "date": "2026-11-20",
+     "published": "2026-11-24",
+     "basis": "Trabalhos a menos (Art. 379.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 4877103.74,
+     "term_days_after": 499
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 4877103.74,
+   "term_days_last": 499,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11131867"
+  },
+  {
+   "id": "13576209",
+   "council": "faro",
+   "published": "2026-02-23",
+   "signed": "2026-02-22",
+   "procedure": "Ajuste Direto Regime Geral",
+   "price": 58500,
+   "base_price": 58500,
+   "term_days": 273,
+   "changes": [
+    {
+     "date": "2026-11-20",
+     "published": "2026-11-24",
+     "basis": "Interesse público (art. 312.º, al. c) do CCP",
+     "act": "Acordo entre as partes",
+     "price_after": 58500,
+     "term_days_after": 515
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 58500,
+   "term_days_last": 515,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=13576209"
+  },
   {
    "id": "11481253",
    "council": "albufeira",
@@ -41,6 +201,62 @@
    "price_last": 1377919.18,
    "term_days_last": 150,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11481253"
+  },
+  {
+   "id": "11671381",
+   "council": "faro",
+   "published": "2025-09-01",
+   "signed": "2025-08-28",
+   "procedure": "Ajuste Direto Regime Geral",
+   "price": 15000,
+   "base_price": 15000,
+   "term_days": 1096,
+   "changes": [
+    {
+     "date": "2026-11-18",
+     "published": "2026-11-25",
+     "basis": "Alteração anormal e imprevisível das circunstâncias (Art. 312.º, al. b) do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 15000,
+     "term_days_after": 1096
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 15000,
+   "term_days_last": 1096,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11671381"
+  },
+  {
+   "id": "11947788",
+   "council": "olhao",
+   "published": "2025-11-14",
+   "signed": "2025-11-13",
+   "procedure": "Ajuste Direto Regime Geral",
+   "price": 369999.4,
+   "base_price": 370000,
+   "term_days": 150,
+   "changes": [
+    {
+     "date": "2026-06-11",
+     "published": "2026-06-12",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 369913.62,
+     "term_days_after": 277
+    },
+    {
+     "date": "2026-11-18",
+     "published": "2026-11-23",
+     "basis": "Trabalhos a menos (Art. 379.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 351799.67,
+     "term_days_after": 277
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 351799.67,
+   "term_days_last": 277,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11947788"
   },
   {
    "id": "15259185",
@@ -113,6 +329,54 @@
    "price_last": 24609.72,
    "term_days_last": 60,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15800444"
+  },
+  {
+   "id": "11728286",
+   "council": "lagos",
+   "published": "2025-09-18",
+   "signed": "2025-09-11",
+   "procedure": "Concurso público simplificado",
+   "price": 1553196.69,
+   "base_price": 2650000,
+   "term_days": 240,
+   "changes": [
+    {
+     "date": "2026-04-30",
+     "published": "2026-05-04",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP) e Trabalhos a Menos (art. 379.º)",
+     "act": "Acordo entre as partes",
+     "price_after": 1820452.45,
+     "term_days_after": 338
+    },
+    {
+     "date": "2026-07-10",
+     "published": "2026-07-15",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 1922737.96,
+     "term_days_after": 338
+    },
+    {
+     "date": "2026-08-31",
+     "published": "2026-09-02",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 2138935.76,
+     "term_days_after": 338
+    },
+    {
+     "date": "2026-11-13",
+     "published": "2026-11-24",
+     "basis": "Trabalhos a menos (Art. 379.º do CCP)",
+     "act": "Acordo entre as partes",
+     "price_after": 2089603.64,
+     "term_days_after": 338
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 2089603.64,
+   "term_days_last": 338,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11728286"
   },
   {
    "id": "15888998",
@@ -270,7 +534,7 @@
    "changes": [
     {
      "date": "2026-11-09",
-     "published": "2026-11-19",
+     "published": "2026-11-26",
      "basis": "Trabalhos Complementares (art. 370.º do CCP)",
      "act": "Acto Administrativo",
      "price_after": 191650.02,
@@ -329,6 +593,30 @@
    "price_last": 396355.92,
    "term_days_last": 100,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15790813"
+  },
+  {
+   "id": "11555958",
+   "council": "silves",
+   "published": "2025-07-04",
+   "signed": "2025-05-27",
+   "procedure": "Concurso público",
+   "price": 353068.85,
+   "base_price": 411450,
+   "term_days": 240,
+   "changes": [
+    {
+     "date": "2026-11-05",
+     "published": "2026-11-24",
+     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
+     "act": "Acto Administrativo",
+     "price_after": 361727.41,
+     "term_days_after": 240
+    }
+   ],
+   "order_uncertain": false,
+   "price_last": 361727.41,
+   "term_days_last": 240,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11555958"
   },
   {
    "id": "11969273",
@@ -1755,46 +2043,6 @@
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12630051"
   },
   {
-   "id": "11728286",
-   "council": "lagos",
-   "published": "2025-09-18",
-   "signed": "2025-09-11",
-   "procedure": "Concurso público simplificado",
-   "price": 1553196.69,
-   "base_price": 2650000,
-   "term_days": 240,
-   "changes": [
-    {
-     "date": "2026-04-30",
-     "published": "2026-05-04",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP) e Trabalhos a Menos (art. 379.º)",
-     "act": "Acordo entre as partes",
-     "price_after": 1820452.45,
-     "term_days_after": 338
-    },
-    {
-     "date": "2026-07-10",
-     "published": "2026-07-15",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 1922737.96,
-     "term_days_after": 338
-    },
-    {
-     "date": "2026-08-31",
-     "published": "2026-09-02",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 2138935.76,
-     "term_days_after": 338
-    }
-   ],
-   "order_uncertain": false,
-   "price_last": 2138935.76,
-   "term_days_last": 338,
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11728286"
-  },
-  {
    "id": "14335560",
    "council": "olhao",
    "published": "2026-03-25",
@@ -2129,54 +2377,6 @@
    "price_last": 2250,
    "term_days_last": 154,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15245171"
-  },
-  {
-   "id": "11367988",
-   "council": "olhao",
-   "published": "2025-04-23",
-   "signed": "2025-04-14",
-   "procedure": "Concurso público",
-   "price": 7334064.91,
-   "base_price": 7500000,
-   "term_days": 450,
-   "changes": [
-    {
-     "date": "2025-04-23",
-     "published": "2025-04-23",
-     "basis": "Alteração anormal e imprevisível das circunstâncias (Art. 312.º, al. a) do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 7334064.91,
-     "term_days_after": 516
-    },
-    {
-     "date": "2025-08-28",
-     "published": "2025-09-09",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 7345468.05,
-     "term_days_after": 516
-    },
-    {
-     "date": "2026-02-20",
-     "published": "2026-02-23",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 7348904.42,
-     "term_days_after": 516
-    },
-    {
-     "date": "2026-08-26",
-     "published": "2026-08-28",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 7391050.34,
-     "term_days_after": 516
-    }
-   ],
-   "order_uncertain": false,
-   "price_last": 7391050.34,
-   "term_days_last": 516,
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11367988"
   },
   {
    "id": "15088654",
@@ -2758,23 +2958,23 @@
     },
     {
      "date": "2026-07-10",
-     "published": "2026-07-15",
+     "published": "2026-11-25",
      "basis": "Trabalhos Complementares (art. 370.º do CCP) e Trabalhos a Menos (art. 379.º)",
      "act": "Acordo entre as partes",
-     "price_after": 425382.67,
+     "price_after": 425383.67,
      "term_days_after": 450
     },
     {
      "date": "2026-08-05",
-     "published": "2026-08-07",
+     "published": "2026-11-25",
      "basis": "Prorrogação de Prazo contratual (art.º 13.º do D.L. n.º 06/2004, 06-01, na sua redação atual)",
      "act": "Acordo entre as partes",
-     "price_after": 425382.67,
+     "price_after": 425383.67,
      "term_days_after": 450
     }
    ],
    "order_uncertain": false,
-   "price_last": 425382.67,
+   "price_last": 425383.67,
    "term_days_last": 450,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11309357"
   },
@@ -3281,54 +3481,6 @@
    "price_last": 67492.45,
    "term_days_last": 100,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15019559"
-  },
-  {
-   "id": "11131867",
-   "council": "lagos",
-   "published": "2025-01-06",
-   "signed": "2025-01-02",
-   "procedure": "Concurso limitado por prévia qualificação simplificado",
-   "price": 4619989.58,
-   "base_price": 5000000,
-   "term_days": 365,
-   "changes": [
-    {
-     "date": "2025-10-29",
-     "published": "2025-10-31",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 4759598.26,
-     "term_days_after": 499
-    },
-    {
-     "date": "2026-02-27",
-     "published": "2026-03-03",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 4805927.3,
-     "term_days_after": 499
-    },
-    {
-     "date": "2026-04-24",
-     "published": "2026-04-27",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 4850650.62,
-     "term_days_after": 499
-    },
-    {
-     "date": "2026-07-10",
-     "published": "2026-07-15",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 4883439.68,
-     "term_days_after": 499
-    }
-   ],
-   "order_uncertain": false,
-   "price_last": 4883439.68,
-   "term_days_last": 499,
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11131867"
   },
   {
    "id": "11736604",
@@ -4129,30 +4281,6 @@
    "price_last": 69900,
    "term_days_last": 555,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11555239"
-  },
-  {
-   "id": "11947788",
-   "council": "olhao",
-   "published": "2025-11-14",
-   "signed": "2025-11-13",
-   "procedure": "Ajuste Direto Regime Geral",
-   "price": 369999.4,
-   "base_price": 370000,
-   "term_days": 150,
-   "changes": [
-    {
-     "date": "2026-06-11",
-     "published": "2026-06-12",
-     "basis": "Trabalhos Complementares (art. 370.º do CCP)",
-     "act": "Acordo entre as partes",
-     "price_after": 369913.62,
-     "term_days_after": 277
-    }
-   ],
-   "order_uncertain": false,
-   "price_last": 369913.62,
-   "term_days_last": 277,
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11947788"
   },
   {
    "id": "11659688",

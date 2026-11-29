@@ -2,8 +2,8 @@
  "source": {
   "title": "Contratos Públicos - Portal Base - IMPIC (open data on dados.gov.pt)",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-  "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261122-100634-34fd9d57/contratos2025.zip",
-  "read_on": "2026-11-26",
+  "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100621-727acaab/contratos2025.zip",
+  "read_on": "2026-11-29",
   "licence": "other-pd (as published on dados.gov.pt)",
   "license": {
    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
@@ -13,7 +13,7 @@
  },
  "buyers": {
   "503830704": {
-   "name": "Infraquinta, E.M.",
+   "name": "Infraquinta - Empresa de Infraestruturas da Quinta do Lago, EM",
    "nif": "503830704",
    "council": "loule"
   },
@@ -38,7 +38,7 @@
    "council": "olhao"
   },
   "504915266": {
-   "name": "Inframoura - Empresa de Infraestruturas de Vilamoura, EM",
+   "name": "Inframoura, E.M.",
    "nif": "504915266",
    "council": "loule"
   },
@@ -58,7 +58,7 @@
    "council": "faro"
   },
   "507236335": {
-   "name": "Taviraverde, Empresa Municipal de Ambiente, E.M.",
+   "name": "Taviraverde - Empresa Municipal de Ambiente, EM",
    "nif": "507236335",
    "council": "tavira"
   },

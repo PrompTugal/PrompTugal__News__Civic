@@ -3,15 +3,15 @@
   "title": "Contratos Públicos - Portal Base - IMPIC: Anúncios and Contratos (open data on dados.gov.pt)",
   "notices_dataset": "https://dados.gov.pt/pt/datasets/66d72fbc58cd7a63dae28712/",
   "notices_resource": [
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261122-100822-869b871c/anuncios2025.json",
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261122-100808-45dc85ae/anuncios2026.json"
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261129-100814-be1b8921/anuncios2025.json",
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261129-100800-c48485ec/anuncios2026.json"
   ],
   "contracts_dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "contracts_resource": [
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261122-100634-34fd9d57/contratos2025.zip",
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261122-100620-185121fb/contratos2026.zip"
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100621-727acaab/contratos2025.zip",
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100608-43775856/contratos2026.zip"
   ],
-  "read_on": "2026-11-26",
+  "read_on": "2026-11-29",
   "licence": "other-pd (as published on dados.gov.pt)",
   "year": "2026"
  },
@@ -38,8 +38,154 @@
   "vila-do-bispo": "506730573",
   "vila-real-de-santo-antonio": "506833224"
  },
- "count": 503,
+ "count": 511,
  "procedures": [
+  {
+   "n": "28218/2026",
+   "council": "lagoa",
+   "kind": "procedure",
+   "published": "2026-11-27",
+   "deadline": "2026-12-03",
+   "procedure": "Concurso público",
+   "types": [
+    "Aquisição de serviços",
+    "Aquisição de serviços"
+   ],
+   "what": "Fornecimento de refeições (catering) para apoio aos eventos do Município: Festa de Natal Sénior, Jantar de Natal dos Trabalhadores/as da Câmara Municipal de Lagoa e Gala do Desporto",
+   "base_price": 111750,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/231/419978473.pdf",
+   "changes": [],
+   "base_price_last": 111750,
+   "contracts": []
+  },
+  {
+   "n": "28109/2026",
+   "council": "loule",
+   "kind": "procedure",
+   "published": "2026-11-26",
+   "deadline": "2026-12-30",
+   "procedure": "Concurso público",
+   "types": [
+    "Aquisição de serviços"
+   ],
+   "what": "CONTRATAÇÃO DE SERVIÇOS DE ELABORAÇÃO DOS PROJETOS DE EXECUÇÃO, PARA A EMPREITADA DE “ARRUAMENTOS EM LOULÉ (VIADUTOS, ARRUAMENTOS E OBRAS COMPLEMENTARES) – REQUALIFICAÇÃO DA URBANIZAÇÃO BOA ENTRADA'",
+   "base_price": 15000,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/230/419978307.pdf",
+   "changes": [],
+   "base_price_last": 15000,
+   "contracts": []
+  },
+  {
+   "n": "28110/2026",
+   "council": "loule",
+   "kind": "procedure",
+   "published": "2026-11-26",
+   "deadline": "2026-12-29",
+   "procedure": "Concurso público",
+   "types": [
+    "Aquisição de serviços"
+   ],
+   "what": "CONTRATAÇÃO DA PRESTAÇÃO DE SERVIÇOS DE IMPRESSÃO DA AGENDA MUNICIPAL DE LOULÉ PARA 2027",
+   "base_price": 59443,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/230/419978313.pdf",
+   "changes": [],
+   "base_price_last": 59443,
+   "contracts": []
+  },
+  {
+   "n": "28126/2026",
+   "council": "albufeira",
+   "kind": "procedure",
+   "published": "2026-11-26",
+   "deadline": "2026-12-24",
+   "procedure": "Concurso público",
+   "types": [
+    "Aquisição de serviços"
+   ],
+   "what": "Concurso Público com publicação no JOUE para aquisição de serviços de limpeza nas escolas do Município de Albufeira",
+   "base_price": 364000,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/230/419978409.pdf",
+   "changes": [],
+   "base_price_last": 364000,
+   "contracts": []
+  },
+  {
+   "n": "27907/2026",
+   "council": "olhao",
+   "kind": "procedure",
+   "published": "2026-11-24",
+   "deadline": "2026-11-29",
+   "procedure": "Concurso público",
+   "types": [
+    "Aquisição de bens móveis",
+    "Aquisição de bens móveis"
+   ],
+   "what": "Aquisição de Equipamentos Tecnológicos e Informáticos para o HUB Azul de Olhão",
+   "base_price": 196565,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/228/419978276.pdf",
+   "changes": [],
+   "base_price_last": 196565,
+   "contracts": []
+  },
+  {
+   "n": "27965/2026",
+   "council": "albufeira",
+   "kind": "procedure",
+   "published": "2026-11-24",
+   "deadline": "2026-12-09",
+   "procedure": "Concurso público",
+   "types": [
+    "Empreitadas de obras públicas"
+   ],
+   "what": "Empreitada de repavimentação da avenida dos descobrimentos desde a rotunda dos relógios até à praça touros",
+   "base_price": 680000,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/228/419978398.pdf",
+   "changes": [],
+   "base_price_last": 680000,
+   "contracts": []
+  },
+  {
+   "n": "27974/2026",
+   "council": "silves",
+   "kind": "procedure",
+   "published": "2026-11-24",
+   "deadline": "2026-11-29",
+   "procedure": "Concurso público",
+   "types": [
+    "Aquisição de serviços"
+   ],
+   "what": "Prestação de serviços contínua de transporte coletivo para atividades do Município de Silves",
+   "base_price": 160000,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/228/419978345.pdf",
+   "changes": [],
+   "base_price_last": 160000,
+   "contracts": []
+  },
+  {
+   "n": "27775/2026",
+   "council": "loule",
+   "kind": "procedure",
+   "published": "2026-11-23",
+   "deadline": "2026-12-28",
+   "procedure": "Concurso público",
+   "types": [
+    "Aquisição de serviços"
+   ],
+   "what": "CONTRATAÇÃO DA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO DO PARQUE INFORMÁTICO DOS AGRUPAMENTOS ESCOLARES E ESCOLAS DO CONCELHO DE LOULÉ",
+   "base_price": 313801.6,
+   "base_stated": true,
+   "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/227/419978018.pdf",
+   "changes": [],
+   "base_price_last": 313801.6,
+   "contracts": []
+  },
   {
    "n": "27702/2026",
    "council": "olhao",
@@ -124,6 +270,7 @@
    "deadline": "2026-12-13",
    "procedure": "Concurso público",
    "types": [
+    "Aquisição de bens móveis",
     "Aquisição de bens móveis"
    ],
    "what": "Aquisição de Equipamento Técnico para o HUB Azul de Olhão",
@@ -473,9 +620,10 @@
    "council": "vila-real-de-santo-antonio",
    "kind": "procedure",
    "published": "2026-10-20",
-   "deadline": "2026-11-27",
+   "deadline": "2026-12-04",
    "procedure": "Concurso público",
    "types": [
+    "Empreitadas de obras públicas",
     "Empreitadas de obras públicas",
     "Empreitadas de obras públicas"
    ],
@@ -490,6 +638,13 @@
      "base_price": 2863566.43,
      "deadline": "2026-11-27",
      "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/221/419977547.pdf"
+    },
+    {
+     "n": "28148/2026",
+     "published": "2026-11-26",
+     "base_price": 2863566.43,
+     "deadline": "2026-12-04",
+     "dr": "https://files.diariodarepublica.pt/cp_hora/2026/11/230/419978517.pdf"
     }
    ],
    "base_price_last": 2863566.43,
@@ -596,6 +751,7 @@
    "deadline": "2026-11-18",
    "procedure": "Concurso público",
    "types": [
+    "Aquisição de bens móveis",
     "Aquisição de bens móveis",
     "Aquisição de bens móveis",
     "Aquisição de bens móveis"
@@ -976,7 +1132,16 @@
    "dr": "https://files.diariodarepublica.pt/cp_hora/2026/10/192/419974442.pdf",
    "changes": [],
    "base_price_last": 79548,
-   "contracts": []
+   "contracts": [
+    {
+     "id": "16009820",
+     "price": 79548,
+     "base_price": 79548,
+     "published": "2026-11-27",
+     "signed": "2026-11-25",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16009820"
+    }
+   ]
   },
   {
    "n": "24410/2026",
@@ -1107,6 +1272,7 @@
    "deadline": "2026-10-19",
    "procedure": "Concurso público",
    "types": [
+    "Aquisição de serviços",
     "Aquisição de serviços"
    ],
    "what": "CONTRATAÇÃO DE SERVIÇOS DE ELABORAÇÃO DOS PROJETOS DE EXECUÇÃO E ESPECIALIDADES PARA O LANÇAMENTO DAS EMPREITADAS “CONSTRUÇÃO DE PARQUES DE ESTACIONAMENTO PARA VIATURAS ABANDONADAS (PARQUE A E PARQUE",
@@ -1462,7 +1628,16 @@
    "dr": "https://files.diariodarepublica.pt/cp_hora/2026/09/185/419973474.pdf",
    "changes": [],
    "base_price_last": 93000,
-   "contracts": []
+   "contracts": [
+    {
+     "id": "15983993",
+     "price": 92628,
+     "base_price": 93000,
+     "published": "2026-11-23",
+     "signed": "2026-11-20",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15983993"
+    }
+   ]
   },
   {
    "n": "22558/2026",
@@ -1776,6 +1951,7 @@
    "deadline": "2026-09-17",
    "procedure": "Concurso público",
    "types": [
+    "Empreitadas de obras públicas",
     "Empreitadas de obras públicas"
    ],
    "what": "PAVIMENTAÇÃO DO CAMINHO EXISTENTE DO MONTE ALTO - COLINAS VERDES",
@@ -2337,7 +2513,16 @@
    "dr": "https://files.diariodarepublica.pt/cp_hora/2026/08/162/419970774.pdf",
    "changes": [],
    "base_price_last": 168958.5,
-   "contracts": []
+   "contracts": [
+    {
+     "id": "15992661",
+     "price": 168958.5,
+     "base_price": 168958.5,
+     "published": "2026-11-25",
+     "signed": "2026-11-03",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15992661"
+    }
+   ]
   },
   {
    "n": "21176/2026",
@@ -6262,7 +6447,16 @@
    "dr": "https://files.diariodarepublica.pt/cp_hora/2026/06/111/419963649.pdf",
    "changes": [],
    "base_price_last": 63000,
-   "contracts": []
+   "contracts": [
+    {
+     "id": "16006106",
+     "price": 51567,
+     "base_price": 63000,
+     "published": "2026-11-26",
+     "signed": "2026-11-13",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16006106"
+    }
+   ]
   },
   {
    "n": "15079/2026",
@@ -7341,7 +7535,24 @@
    "dr": "https://files.diariodarepublica.pt/cp_hora/2026/05/099/419962006.pdf",
    "changes": [],
    "base_price_last": 210000,
-   "contracts": []
+   "contracts": [
+    {
+     "id": "15985337",
+     "price": 24000,
+     "base_price": 210000,
+     "published": "2026-11-23",
+     "signed": "2026-06-26",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15985337"
+    },
+    {
+     "id": "15985344",
+     "price": 186000,
+     "base_price": 210000,
+     "published": "2026-11-23",
+     "signed": "2026-06-29",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15985344"
+    }
+   ]
   },
   {
    "n": "13077/2026",
@@ -12923,6 +13134,7 @@
    "deadline": "2026-03-18",
    "procedure": "Concurso público",
    "types": [
+    "Aquisição de serviços",
     "Aquisição de serviços"
    ],
    "what": "CONTRATAÇÃO DE SERVIÇOS DE APOIO A EVENTOS DO MUNICÍPIO",
@@ -12931,7 +13143,24 @@
    "dr": "https://files.diariodarepublica.pt/cp_hora/2026/02/030/419950718.pdf",
    "changes": [],
    "base_price_last": 208350,
-   "contracts": []
+   "contracts": [
+    {
+     "id": "15991844",
+     "price": 55400,
+     "base_price": 208350,
+     "published": "2026-11-25",
+     "signed": "2026-11-05",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15991844"
+    },
+    {
+     "id": "15992090",
+     "price": 49750,
+     "base_price": 208350,
+     "published": "2026-11-25",
+     "signed": "2026-11-05",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=15992090"
+    }
+   ]
   },
   {
    "n": "3261/2026",

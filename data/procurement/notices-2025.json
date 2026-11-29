@@ -3,15 +3,15 @@
   "title": "Contratos Públicos - Portal Base - IMPIC: Anúncios and Contratos (open data on dados.gov.pt)",
   "notices_dataset": "https://dados.gov.pt/pt/datasets/66d72fbc58cd7a63dae28712/",
   "notices_resource": [
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261122-100822-869b871c/anuncios2025.json",
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261122-100808-45dc85ae/anuncios2026.json"
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261129-100814-be1b8921/anuncios2025.json",
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/20261129-100800-c48485ec/anuncios2026.json"
   ],
   "contracts_dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
   "contracts_resource": [
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261122-100634-34fd9d57/contratos2025.zip",
-   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261122-100620-185121fb/contratos2026.zip"
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100621-727acaab/contratos2025.zip",
+   "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100608-43775856/contratos2026.zip"
   ],
-  "read_on": "2026-11-26",
+  "read_on": "2026-11-29",
   "licence": "other-pd (as published on dados.gov.pt)",
   "year": "2025"
  },
@@ -12283,6 +12283,14 @@
    "base_price_last": 383645.2,
    "contracts": [
     {
+     "id": "12527326",
+     "price": 75671.44,
+     "base_price": 383645.2,
+     "published": "2026-01-13",
+     "signed": "2025-09-25",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12527326"
+    },
+    {
      "id": "12525195",
      "price": 33642.84,
      "base_price": 383645.2,
@@ -12297,14 +12305,6 @@
      "published": "2026-01-13",
      "signed": "2025-09-25",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12526775"
-    },
-    {
-     "id": "12527326",
-     "price": 75671.44,
-     "base_price": 383645.2,
-     "published": "2026-01-13",
-     "signed": "2025-09-25",
-     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12527326"
     },
     {
      "id": "12522099",
@@ -13478,6 +13478,14 @@
    "base_price_last": 701392.62,
    "contracts": [
     {
+     "id": "11662972",
+     "price": 93131.28,
+     "base_price": 701392.62,
+     "published": "2025-08-26",
+     "signed": "2025-08-14",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11662972"
+    },
+    {
      "id": "11659688",
      "price": 239735.82,
      "base_price": 701392.62,
@@ -13500,14 +13508,6 @@
      "published": "2025-08-26",
      "signed": "2025-08-14",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11660021"
-    },
-    {
-     "id": "11662972",
-     "price": 93131.28,
-     "base_price": 701392.62,
-     "published": "2025-08-26",
-     "signed": "2025-08-14",
-     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11662972"
     },
     {
      "id": "11662973",
@@ -13867,14 +13867,6 @@
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12478910"
     },
     {
-     "id": "12479885",
-     "price": 34598.74,
-     "base_price": 127041.08,
-     "published": "2026-01-09",
-     "signed": "2025-11-25",
-     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12479885"
-    },
-    {
      "id": "12481853",
      "price": 10952.7,
      "base_price": 127041.08,
@@ -13905,6 +13897,14 @@
      "published": "2026-01-09",
      "signed": "2025-07-21",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12485831"
+    },
+    {
+     "id": "12479885",
+     "price": 34598.74,
+     "base_price": 127041.08,
+     "published": "2026-01-09",
+     "signed": "2025-11-25",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=12479885"
     },
     {
      "id": "12630051",
@@ -14381,20 +14381,20 @@
    "base_price_last": 480000,
    "contracts": [
     {
-     "id": "11627378",
-     "price": 120000,
-     "base_price": 480000,
-     "published": "2025-08-06",
-     "signed": "2025-07-24",
-     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11627378"
-    },
-    {
      "id": "11627466",
      "price": 126000,
      "base_price": 480000,
      "published": "2025-08-06",
      "signed": "2025-07-24",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11627466"
+    },
+    {
+     "id": "11627378",
+     "price": 120000,
+     "base_price": 480000,
+     "published": "2025-08-06",
+     "signed": "2025-07-24",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11627378"
     },
     {
      "id": "11627493",
@@ -14493,20 +14493,20 @@
    "base_price_last": 145500,
    "contracts": [
     {
-     "id": "11546354",
-     "price": 48500,
-     "base_price": 145500,
-     "published": "2025-07-01",
-     "signed": "2025-06-27",
-     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11546354"
-    },
-    {
      "id": "11546360",
      "price": 48500,
      "base_price": 145500,
      "published": "2025-07-01",
      "signed": "2025-06-30",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11546360"
+    },
+    {
+     "id": "11546354",
+     "price": 48500,
+     "base_price": 145500,
+     "published": "2025-07-01",
+     "signed": "2025-06-27",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11546354"
     }
    ]
   },
@@ -15742,20 +15742,20 @@
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11634767"
     },
     {
-     "id": "11634789",
-     "price": 216224,
-     "base_price": 1745120,
-     "published": "2025-08-11",
-     "signed": "2025-07-17",
-     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11634789"
-    },
-    {
      "id": "11634804",
      "price": 70125,
      "base_price": 1745120,
      "published": "2025-08-11",
      "signed": "2025-07-11",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11634804"
+    },
+    {
+     "id": "11634789",
+     "price": 216224,
+     "base_price": 1745120,
+     "published": "2025-08-11",
+     "signed": "2025-07-17",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11634789"
     }
    ]
   },
@@ -17770,6 +17770,14 @@
    "base_price_last": 716632.4,
    "contracts": [
     {
+     "id": "11558341",
+     "price": 149000,
+     "base_price": 716632.4,
+     "published": "2025-07-07",
+     "signed": "2025-06-18",
+     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11558341"
+    },
+    {
      "id": "11558262",
      "price": 153048.18,
      "base_price": 716632.4,
@@ -17792,14 +17800,6 @@
      "published": "2025-07-07",
      "signed": "2025-06-18",
      "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11558334"
-    },
-    {
-     "id": "11558341",
-     "price": 149000,
-     "base_price": 716632.4,
-     "published": "2025-07-07",
-     "signed": "2025-06-18",
-     "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11558341"
     }
    ]
   },
@@ -19697,7 +19697,7 @@
    "contracts": [
     {
      "id": "11621409",
-     "price": 9480000,
+     "price": 9489000,
      "base_price": 9856965.43,
      "published": "2025-08-04",
      "signed": "2025-07-21",

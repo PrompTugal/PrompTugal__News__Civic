@@ -2,8 +2,8 @@
  "source": {
   "title": "Contratos Públicos - Portal Base - IMPIC (open data on dados.gov.pt)",
   "dataset": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
-  "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261122-100634-34fd9d57/contratos2025.zip",
-  "read_on": "2026-11-26",
+  "resource": "https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100621-727acaab/contratos2025.zip",
+  "read_on": "2026-11-29",
   "licence": "other-pd (as published on dados.gov.pt)",
   "license": {
    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
@@ -19,10 +19,6 @@
   "silves": {
    "name": "Município de Silves",
    "nif": "506818837"
-  },
-  "lagos": {
-   "name": "Município de Lagos",
-   "nif": "505170876"
   },
   "loule": {
    "name": "Município de Loulé",
@@ -56,13 +52,13 @@
    "name": "Município de Portimão",
    "nif": "505309939"
   },
-  "sao-bras-de-alportel": {
-   "name": "Município de São Brás de Alportel",
-   "nif": "503219924"
-  },
   "vila-do-bispo": {
    "name": "Município de Vila do Bispo",
    "nif": "506730573"
+  },
+  "lagos": {
+   "name": "Município de Lagos",
+   "nif": "505170876"
   },
   "alcoutim": {
    "name": "Município de Alcoutim",
@@ -72,12 +68,16 @@
    "name": "Município de Tavira",
    "nif": "501067191"
   },
+  "sao-bras-de-alportel": {
+   "name": "Município de São Brás de Alportel",
+   "nif": "503219924"
+  },
   "monchique": {
    "name": "Município de Monchique",
    "nif": "506826961"
   }
  },
- "count": 4308,
+ "count": 4311,
  "contracts": [
   {
    "id": "15958966",
@@ -8002,7 +8002,7 @@
    "suppliers": [
     {
      "nif": "502034866",
-     "name": "Know How - Sociedade de Ensino de LÃ­nguas e Acção Social, Unipessoal Lda.",
+     "name": "Know How - Sociedade de Ensino de Línguas e Acção Social, Unipessoal Lda.",
      "country": "PRT",
      "sme": "Sim"
     }
@@ -8686,7 +8686,7 @@
    "suppliers": [
     {
      "nif": "502034866",
-     "name": "Know How - Sociedade de Ensino de LÃ­nguas e Acção Social, Unipessoal Lda.",
+     "name": "Know How - Sociedade de Ensino de Línguas e Acção Social, Unipessoal Lda.",
      "country": "PRT",
      "sme": "Sim"
     }
@@ -56439,7 +56439,7 @@
      "nif": "501961402",
      "name": "Rebocalgarve Reboques Algarve, Lda",
      "country": "PRT",
-     "sme": "Sim"
+     "sme": null
     }
    ],
    "price": 15000,
@@ -71880,7 +71880,7 @@
      "sme": "Sim"
     }
    ],
-   "price": 9480000,
+   "price": 9489000,
    "base_price": 9856965.43,
    "published": "2025-08-04",
    "signed": "2025-07-21",
@@ -75978,14 +75978,14 @@
    "procedure": "Concurso público",
    "suppliers": [
     {
-     "nif": "502382252",
-     "name": "HIDRALGAR - EQUIPAMENTOS ELECTROMECÂNICOS, S.A.",
+     "nif": "513797874",
+     "name": "PAVIWATER, UNIPESSOAL, LDA",
      "country": "PRT",
      "sme": null
     },
     {
-     "nif": "513797874",
-     "name": "PAVIWATER, UNIPESSOAL, LDA",
+     "nif": "502382252",
+     "name": "HIDRALGAR - EQUIPAMENTOS ELECTROMECÂNICOS, S.A.",
      "country": "PRT",
      "sme": null
     }
@@ -87693,7 +87693,7 @@
      "nif": "510917259",
      "name": "L37, Lda",
      "country": "PRT",
-     "sme": "Sim"
+     "sme": null
     }
    ],
    "price": 353068.85,
@@ -93684,14 +93684,14 @@
    "procedure": "Concurso público",
    "suppliers": [
     {
-     "nif": "502877472",
-     "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
+     "nif": "503210560",
+     "name": "Suma",
      "country": "PRT",
      "sme": null
     },
     {
-     "nif": "503210560",
-     "name": "Suma",
+     "nif": "502877472",
+     "name": "ECOAMBIENTE - Serviços e Meio Ambiente S.A.",
      "country": "PRT",
      "sme": null
     }
@@ -104834,14 +104834,14 @@
    "procedure": "Concurso público",
    "suppliers": [
     {
-     "nif": "505070022",
-     "name": "VecoUrbandesign Unipessoal, Lda",
+     "nif": "509295770",
+     "name": "Play Planet, Lda",
      "country": "PRT",
      "sme": null
     },
     {
-     "nif": "509295770",
-     "name": "Play Planet, Lda",
+     "nif": "516709674",
+     "name": "GOVI - URBANISMO, Unipessoal Lda",
      "country": "PRT",
      "sme": null
     },
@@ -104852,8 +104852,8 @@
      "sme": null
     },
     {
-     "nif": "516709674",
-     "name": "GOVI - URBANISMO, Unipessoal Lda",
+     "nif": "505070022",
+     "name": "VecoUrbandesign Unipessoal, Lda",
      "country": "PRT",
      "sme": null
     }
@@ -130134,13 +130134,13 @@
      "nif": "513797874",
      "name": "PAVIWATER, UNIPESSOAL, LDA",
      "country": "PRT",
-     "sme": "Sim"
+     "sme": null
     },
     {
      "nif": "502382252",
      "name": "HIDRALGAR - EQUIPAMENTOS ELECTROMECÂNICOS, S.A.",
      "country": "PRT",
-     "sme": "Sim"
+     "sme": null
     }
    ],
    "price": 239999.36,
@@ -163519,14 +163519,14 @@
    "procedure": "Concurso limitado por prévia qualificação simplificado",
    "suppliers": [
     {
-     "nif": "502544180",
-     "name": "VODAFONE PORTUGAL, COMUNICAÇÕES PESSOAIS, SA",
+     "nif": "503171565",
+     "name": "Mota-Engil ATIV - Gestão e Manutenção de Ativos, S.A.",
      "country": "PRT",
      "sme": null
     },
     {
-     "nif": "503171565",
-     "name": "Mota-Engil ATIV - Gestão e Manutenção de Ativos, S.A.",
+     "nif": "502544180",
+     "name": "VODAFONE PORTUGAL, COMUNICAÇÕES PESSOAIS, SA",
      "country": "PRT",
      "sme": null
     }
@@ -163659,6 +163659,118 @@
    "legal_basis": "Artigo 20.º, n.º 1, alínea d) do Código dos Contratos Públicos",
    "bids": 1,
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=11127651",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16000071",
+   "council": "lagos",
+   "object": null,
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Contratação excluída II",
+   "suppliers": [
+    {
+     "withheld": true,
+     "country": "PRT"
+    }
+   ],
+   "price": 5102.23,
+   "base_price": 5102.23,
+   "published": "2026-11-26",
+   "signed": "2025-02-25",
+   "cpv": [
+    {
+     "id": "79993000-1",
+     "desc": "Serviços de gestão de edifícios e instalações"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Lagos"
+   ],
+   "legal_basis": "artigo 5.º n.º 1 do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16000071",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16000171",
+   "council": "lagos",
+   "object": "Pagamento de Quotas 2025 às Terras do Infante – Associação de Municípios",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Contratação excluída II",
+   "suppliers": [
+    {
+     "nif": "504821369",
+     "name": "Terras do Infante - Associação de Municípios",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 120000,
+   "base_price": 120000,
+   "published": "2026-11-26",
+   "signed": "2025-06-12",
+   "cpv": [
+    {
+     "id": "98130000-3",
+     "desc": "Serviços diversos prestados por organizações associativas"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Lagos"
+   ],
+   "legal_basis": "artigo 5.º n.º 1 do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16000171",
+   "license": {
+    "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
+    "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
+    "id": "other-pd"
+   }
+  },
+  {
+   "id": "16003523",
+   "council": "lagos",
+   "object": "Serviços de carácter promocional destinados à ativação da marca “Lagos” no Autódromo Internacional do Algarve.",
+   "type": [
+    "Aquisição de serviços"
+   ],
+   "procedure": "Contratação excluída II",
+   "suppliers": [
+    {
+     "nif": "504395688",
+     "name": "Parkalgar - Parques Tecnológicos e Desportivos, S.A.",
+     "country": "PRT",
+     "sme": "Sim"
+    }
+   ],
+   "price": 10350,
+   "base_price": 10350,
+   "published": "2026-11-26",
+   "signed": "2025-02-17",
+   "cpv": [
+    {
+     "id": "79341000-6",
+     "desc": "Serviços de publicidade"
+    }
+   ],
+   "place": [
+    "Portugal, Faro, Lagos"
+   ],
+   "legal_basis": "artigo 5.º n.º 1 do Código dos Contratos Públicos",
+   "bids": 1,
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&id=16003523",
    "license": {
     "name": "Outra (Domínio Público), as dados.gov.pt publishes it for this dataset",
     "url": "https://dados.gov.pt/pt/datasets/66d72d488ca4b7cb2de28712/",
