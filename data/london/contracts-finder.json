@@ -2,9 +2,9 @@
  "source": {
   "title": "London public contracts (Contracts Finder)",
   "file": "https://data.promptugal.news/api/v1/contracts-finder/latest.json",
-  "read_at": "2026-12-01T07:04:13Z",
-  "window_from": "2026-11-30T07:04:13Z",
-  "window_to": "2026-12-01T07:04:13Z",
+  "read_at": "2026-12-01T18:05:22Z",
+  "window_from": "2026-11-30T18:05:22Z",
+  "window_to": "2026-12-01T18:05:22Z",
   "publisher": "Contracts Finder, UK government (Crown Commercial Service, as its licence names)",
   "page": "https://www.contractsfinder.service.gov.uk/",
   "about": "Procurement notices that London public bodies published on Contracts Finder in the 24 hours before the read: each with its notice page, stage, title, buyer (as published: mostly public bodies, sometimes an agent publishing for one), the buyer's postcode district, value, award value and deadline, as published. London means the buyer's locality says London or its postcode area lies wholly inside Greater London (E, EC, N, NW, SE, SW, W, WC); bodies in the outer areas that straddle the boundary are not counted. When the locality says London it counts even if the postcode lies outside London: some national bodies publish a non-geographic postcode (HMRC uses SS99, Southend) with a London address. Suppliers and contacts are not kept. Source: Contracts Finder (Crown Commercial Service); OGL v3.0. ",
@@ -17,244 +17,94 @@
   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0."
  },
  "counts": {
-  "london_notices": 25,
-  "all_notices_in_window": 191
+  "london_notices": 26,
+  "all_notices_in_window": 144
  },
  "notices": [
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6b432243-7385-43b0-8757-57492add3a7d",
-   "published": "2026-11-30T17:40:04Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/711c89b4-cdfe-4d69-8f30-1eab2de11ab5",
+   "published": "2026-12-01T15:51:09Z",
    "stage": [
     "tender"
    ],
-   "title": "Euston Sprayed Concrete",
-   "buyer": "SCS JV",
-   "district": "WC1B",
+   "title": "CA18722 - Twyford Church of England Academies Trust - Building Cleaning Tender",
+   "buyer": "Twyford C of E Academies Trust",
+   "district": "W3",
    "status": "active",
-   "value_gbp": 5000000,
+   "value_gbp": 900000,
    "award_gbp": null,
-   "deadline": "2026-12-08T11:19:00Z",
-   "method": ""
+   "deadline": "2027-01-11T12:00:00Z",
+   "method": "open"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/cffe5321-022d-4d98-b6ac-c6a9e8ff6637",
-   "published": "2026-11-30T16:45:42Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Contract Extension with SSCL",
-   "buyer": "Cabinet Office",
-   "district": "SW1A",
-   "status": "complete",
-   "value_gbp": 25000,
-   "award_gbp": 25000,
-   "deadline": "2026-07-17T17:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/fad67fec-a746-4e1d-a221-d108b64cc4c8",
-   "published": "2026-11-30T16:36:09Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Microsoft Azure, PaaS and IaaS Managed Support Services",
-   "buyer": "The Insolvency Service",
-   "district": "SW1P",
-   "status": "complete",
-   "value_gbp": 1570932,
-   "award_gbp": 1570932,
-   "deadline": "2026-10-05T10:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/536a5a3a-a330-4263-b1c8-8789234da146",
-   "published": "2026-11-30T16:03:30Z",
-   "stage": [
-    "award"
-   ],
-   "title": "NW PFR Lot 2 Bacup",
-   "buyer": "Environment Agency",
-   "district": "SW1P",
-   "status": "complete",
-   "value_gbp": 79104.01,
-   "award_gbp": 79104.01,
-   "deadline": "2026-11-17T12:00:00Z",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6af7d2ef-0f89-4122-a346-d28d051a87dd",
-   "published": "2026-11-30T15:59:18Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Education Estates' Legal Service Panel Alliance",
-   "buyer": "Department for Education",
-   "district": "SW1P",
-   "status": "complete",
-   "value_gbp": null,
-   "award_gbp": 6000000,
-   "deadline": "2026-07-15T12:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/dab949ed-25db-4dd1-84c6-87ea237a043a",
-   "published": "2026-11-30T15:43:39Z",
-   "stage": [
-    "award"
-   ],
-   "title": "AOMR North Lot 2 Pumped Eel Pass DA-JN Bentley-CLA Eel Pass Programme",
-   "buyer": "Environment Agency",
-   "district": "SW1P",
-   "status": "complete",
-   "value_gbp": 183948.53,
-   "award_gbp": 183948.53,
-   "deadline": "2026-10-28T12:00:00Z",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/5dde7b4f-fff5-4db7-a66e-14f3e8f2f88b",
-   "published": "2026-11-30T15:43:19Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Transformation Delivery Services - Establishing Operational Excellence (EOE)",
-   "buyer": "NHS England",
-   "district": "SE1",
-   "status": "complete",
-   "value_gbp": 25800000,
-   "award_gbp": 25800000,
-   "deadline": "2026-08-07T12:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/88761611-634a-400d-aaac-63df78c9e94d",
-   "published": "2026-11-30T15:34:59Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Transformation Delivery Services - Transforming and Connecting Care (TCC)",
-   "buyer": "(buyer not named)",
-   "district": "SE1",
-   "status": "complete",
-   "value_gbp": 41400000,
-   "award_gbp": 41400000,
-   "deadline": "2026-08-07T12:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/63fe71d2-7766-4567-9e62-058c7379cf54",
-   "published": "2026-11-30T14:34:08Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/37fef88b-a605-4741-a575-e2aea77c5253",
+   "published": "2026-12-01T15:48:47Z",
    "stage": [
     "tender"
    ],
-   "title": "DSP1 1453 Tamar Way Tree Works",
+   "title": "DSP1 1460 Tree Works",
    "buyer": "London Borough of Haringey",
-   "district": "N17",
+   "district": "N22",
    "status": "active",
    "value_gbp": 90000,
    "award_gbp": null,
-   "deadline": "2026-12-06T14:28:50Z",
+   "deadline": "2026-12-07T15:41:33Z",
    "method": "selective"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/288d5486-0d1c-48e6-abcc-4173d050d69c",
-   "published": "2026-11-30T13:50:58Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/aa9f542f-c965-49f1-8352-edaea2d9ab43",
+   "published": "2026-12-01T15:47:19Z",
    "stage": [
     "award"
    ],
-   "title": "Legal Services in Relation to Ad-Hoc Advice for Trade Remedies and International Trade Law",
-   "buyer": "Department for Business and Trade",
-   "district": "SW1A",
+   "title": "Clerk of Works service for Warm Homes Local Grant",
+   "buyer": "TRANSPORT FOR LONDON",
+   "district": "E16",
    "status": "complete",
-   "value_gbp": 600000,
-   "award_gbp": 600000,
-   "deadline": "2026-11-24T23:59:00Z",
+   "value_gbp": 145540,
+   "award_gbp": 145540,
+   "deadline": "2026-08-03T00:00:00+01:00",
    "method": "selective"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/9c995f83-5b23-446e-9c01-85c664e1b79c",
-   "published": "2026-11-30T12:00:00Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/4f5b5f8b-73eb-4f59-9521-3106d088374e",
+   "published": "2026-12-01T15:46:58Z",
    "stage": [
     "award"
    ],
-   "title": "HAR6139: Cost Consultant - Augusta Street",
-   "buyer": "Tower Hamlets",
-   "district": "E1",
+   "title": "Provision of Employment Legal Advisory and Litigation Services",
+   "buyer": "Government Legal Department",
+   "district": "SW1H",
    "status": "complete",
-   "value_gbp": 270525,
-   "award_gbp": 270525,
-   "deadline": "2025-11-20T12:00:00Z",
-   "method": ""
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/48e3f148-ed26-4530-988d-4be47b5a7bae",
-   "published": "2026-11-30T11:42:57Z",
-   "stage": [
-    "award"
-   ],
-   "title": "EAN - AOMR - Houghton Four Gate",
-   "buyer": "Environment Agency",
-   "district": "SW1P",
-   "status": "complete",
-   "value_gbp": 103541.71,
-   "award_gbp": 103541.71,
-   "deadline": "2026-09-25T17:00:00+01:00",
+   "value_gbp": 26500000,
+   "award_gbp": 4500000,
+   "deadline": "2026-08-24T14:00:00+01:00",
    "method": "selective"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/38acccbe-3984-48d5-852c-760710cc1192",
-   "published": "2026-11-30T11:40:05Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/7f73d4d0-564a-4615-999e-82f5ed7fd4a4",
+   "published": "2026-12-01T15:33:00Z",
    "stage": [
     "award"
    ],
-   "title": "HAR6193: Brunton Wharf EA Appointment",
-   "buyer": "Tower Hamlets",
-   "district": "E1",
+   "title": "Supply of Pan London Underground Rotating Machines and the performance of related services",
+   "buyer": "TRANSPORT FOR LONDON",
+   "district": "E20",
    "status": "complete",
-   "value_gbp": 257250,
-   "award_gbp": 257250,
-   "deadline": "2026-05-29T12:00:00+01:00",
-   "method": "direct"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/e60920bf-1fd5-4509-8dac-d3d4a54d2bab",
-   "published": "2026-11-30T11:34:29Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Repairs to the House of Lords Chamber Roof - Main Works",
-   "buyer": "The Corporate Officer of the House of Commons and the Corporate Officer of the House of Lords (acting jointly)",
-   "district": "SW1A",
-   "status": "complete",
-   "value_gbp": 31000000,
-   "award_gbp": 24943388.55,
-   "deadline": "2025-03-20T17:00:00Z",
+   "value_gbp": 58504000,
+   "award_gbp": 58504000,
+   "deadline": "2026-07-10T15:56:00+01:00",
    "method": "selective"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/00d1596a-fa10-4224-9987-939c40cb382f",
-   "published": "2026-11-30T11:09:43Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Provision of Endpoint security management Software and Support",
-   "buyer": "BANK OF ENGLAND",
-   "district": "EC2R",
-   "status": "complete",
-   "value_gbp": 212671.12,
-   "award_gbp": 212671.12,
-   "deadline": "2026-09-16T17:00:00+01:00",
-   "method": ""
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6ad1a26c-60e5-41bc-b6f6-b09ba31651d3",
-   "published": "2026-11-30T11:05:38Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/f1712f2a-96ca-4764-84c6-20aa1c3bf95c",
+   "published": "2026-12-01T14:59:57Z",
    "stage": [
     "planning"
    ],
-   "title": "MVNO Market Dynamics Research Programme",
-   "buyer": "DSIT",
-   "district": "SW1A",
+   "title": "Biometric Remote Enrolment Trials (Mobile Devices) - Phase 2",
+   "buyer": "Home Office",
+   "district": "SW1P",
    "status": "planning",
    "value_gbp": null,
    "award_gbp": null,
@@ -262,137 +112,300 @@
    "method": ""
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/276e3c8a-f611-45ee-b2e6-4ecfc4b0b080",
-   "published": "2026-11-30T11:03:22Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Integrated Workplace Management Software and Support",
-   "buyer": "BANK OF ENGLAND",
-   "district": "EC2R",
-   "status": "complete",
-   "value_gbp": 713656.58,
-   "award_gbp": 713656.58,
-   "deadline": "2026-08-01T17:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/0cb829c8-5e1d-47ed-ad60-b36a180648d2",
-   "published": "2026-11-30T10:29:26Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Architectural and Building Regulations Principal Designer services for the Paediatric Burns ICU refurbishment project at Chelsea and Westminster Hospital",
-   "buyer": "Chelsea and Westminster Hospital NHS Foundation Trust",
-   "district": "NW1",
-   "status": "complete",
-   "value_gbp": 61285,
-   "award_gbp": 61285,
-   "deadline": "2026-10-12T12:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/501afbdd-eb05-4249-af5a-9d7264d39c7d",
-   "published": "2026-11-30T10:15:08Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Wimbledon Police Station Refurbishment",
-   "buyer": "METROPOLITAN POLICE SERVICE",
-   "district": "DA15",
-   "status": "complete",
-   "value_gbp": 3862930.33,
-   "award_gbp": 3862930.33,
-   "deadline": "2026-06-20T17:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/44a88563-512b-4626-9cd0-0b0c1d2edc36",
-   "published": "2026-11-30T10:07:51Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Barnet PS M&E Works",
-   "buyer": "METROPOLITAN POLICE SERVICE",
-   "district": "DA15",
-   "status": "complete",
-   "value_gbp": 262713.61,
-   "award_gbp": 262713.61,
-   "deadline": "2026-10-12T00:00:00+01:00",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/af2aa47f-915c-4fd1-a479-6705a2d1d6ee",
-   "published": "2026-11-30T10:03:30Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Kingston PS M&E Works",
-   "buyer": "METROPOLITAN POLICE SERVICE",
-   "district": "DA15",
-   "status": "complete",
-   "value_gbp": 238900.02,
-   "award_gbp": 238900.02,
-   "deadline": "2026-11-11T00:00:00Z",
-   "method": "selective"
-  },
-  {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/21d8a13a-52a5-4b08-be5b-d1aee9fe1801",
-   "published": "2026-11-30T09:21:10Z",
-   "stage": [
-    "award"
-   ],
-   "title": "Reading Office Test Fit Appraisals",
-   "buyer": "Department for Environment, Food & Rural Affairs",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/dc10d7f5-4300-4379-824b-71db4b1ea151",
+   "published": "2026-12-01T14:39:06Z",
+   "stage": [],
+   "title": "THRE02-B02 Technical Advisors to support the Rail Contract Projects",
+   "buyer": "DfTc - Department for Transport",
    "district": "SW1P",
    "status": "complete",
-   "value_gbp": 39548.35,
-   "award_gbp": 39548.35,
-   "deadline": "2026-10-30T12:00:00Z",
+   "value_gbp": 277094,
+   "award_gbp": 277094,
+   "deadline": "2024-04-26T17:00:00+01:00",
    "method": "selective"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/3aaaf093-6ef9-4912-980c-c427d07c106c",
-   "published": "2026-11-30T09:01:51Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/c3571d34-2dbd-4324-bb7e-3e19fdcdaf9f",
+   "published": "2026-12-01T14:26:55Z",
    "stage": [
     "award"
    ],
-   "title": "TODW - Residual Science Deployment and transition",
+   "title": "Hearings Procedure",
+   "buyer": "Government Legal Department",
+   "district": "SW1H",
+   "status": "complete",
+   "value_gbp": 59222,
+   "award_gbp": 59222,
+   "deadline": "2026-11-02T17:00:00Z",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a038946b-53de-4830-ae20-abc6bdcc5648",
+   "published": "2026-12-01T14:20:59Z",
+   "stage": [
+    "award"
+   ],
+   "title": "JREAP ITHC Award Notice",
+   "buyer": "Ministry of Defence",
+   "district": "HA6",
+   "status": "complete",
+   "value_gbp": 18340,
+   "award_gbp": 21332.4,
+   "deadline": "2026-11-02T17:00:00Z",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/fd202fac-66e7-4559-8e30-342d218c0ad2",
+   "published": "2026-12-01T13:56:26Z",
+   "stage": [
+    "award"
+   ],
+   "title": "TODW Apple Mac Secure OS Design and Build UKHSA",
    "buyer": "UK Health Security Agency",
    "district": "E14",
    "status": "complete",
-   "value_gbp": 1400000,
-   "award_gbp": 1400000,
-   "deadline": "2026-10-30T11:15:00Z",
+   "value_gbp": 99200,
+   "award_gbp": 99200,
+   "deadline": "2026-11-19T12:00:00Z",
    "method": "selective"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/d75953c6-c169-4c76-a5fa-e948bb2fc4d5",
-   "published": "2026-11-30T08:26:45Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/10d64d33-07d3-4d07-9a9e-847e2b4b7d3e",
+   "published": "2026-12-01T13:26:07Z",
    "stage": [
     "award"
    ],
-   "title": "Thames Tideway Tunnel - Finance adviser",
-   "buyer": "Department for Environment, Food & Rural Affairs",
-   "district": "SW1P",
+   "title": "eDisclosure and Review Services 2",
+   "buyer": "Government Legal Department",
+   "district": "SW1H",
    "status": "complete",
-   "value_gbp": 60000,
-   "award_gbp": 60000,
-   "deadline": "2026-11-23T12:00:00Z",
+   "value_gbp": 48131.02,
+   "award_gbp": 48131.02,
+   "deadline": "2026-11-27T12:00:00Z",
    "method": "selective"
   },
   {
-   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6a83f47d-8b78-4400-9351-e08fca66c43e",
-   "published": "2026-11-30T07:14:33Z",
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/5dded4bd-57ce-4239-a463-cc34bb2abd10",
+   "published": "2026-12-01T13:21:58Z",
+   "stage": [
+    "award"
+   ],
+   "title": "Project profession support for rapid delivery of an AI-enabled adviser support trial through Storm",
+   "buyer": "DEFRA",
+   "district": "SW1P",
+   "status": "complete",
+   "value_gbp": 81858,
+   "award_gbp": 81858,
+   "deadline": "2026-12-01T12:00:00Z",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/9a883eae-efc9-4e86-a9c9-a072b8173394",
+   "published": "2026-12-01T12:40:05Z",
+   "stage": [
+    "award"
+   ],
+   "title": "LAS Business Continuity Solution to Replace Fax Machines",
+   "buyer": "London Ambulance Service NHS Trust",
+   "district": "SE1",
+   "status": "complete",
+   "value_gbp": 86294.18,
+   "award_gbp": 86294.18,
+   "deadline": "2026-06-08T14:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a96f7bca-bac4-4989-8165-cfa72ce11b8f",
+   "published": "2026-12-01T12:22:08Z",
+   "stage": [
+    "award"
+   ],
+   "title": "Mandatory Water Efficiency Labelling Scheme - Label Generator",
+   "buyer": "Defra",
+   "district": "SW1P",
+   "status": "complete",
+   "value_gbp": 47750,
+   "award_gbp": 47750,
+   "deadline": "2026-09-04T12:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/dc2c4ab2-bfbf-4514-a7ef-f9e0825e4388",
+   "published": "2026-12-01T12:10:13Z",
+   "stage": [
+    "award"
+   ],
+   "title": "THRE0093 Rail Delivery Commercial Support",
+   "buyer": "DfTc - Department for Transport",
+   "district": "SW1P",
+   "status": "complete",
+   "value_gbp": 302400,
+   "award_gbp": 302400,
+   "deadline": "2026-11-16T17:00:00Z",
+   "method": ""
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/9348518a-f1c8-4b13-9fca-778d96676ef5",
+   "published": "2026-12-01T11:48:04Z",
+   "stage": [
+    "award"
+   ],
+   "title": "AOMR North Lot 2 Pumped Eel Pass DA-Galliford-CLA Eel Pass Programme",
+   "buyer": "Environment Agency",
+   "district": "SW1P",
+   "status": "complete",
+   "value_gbp": 99828.29,
+   "award_gbp": 99828.29,
+   "deadline": "2026-07-03T12:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/6cb174b5-2d9e-4268-92c9-f0597ce9a8e6",
+   "published": "2026-12-01T11:47:50Z",
+   "stage": [
+    "award"
+   ],
+   "title": "PD and lead designer for Fire Remediation works",
+   "buyer": "SOUTHERN HOUSING",
+   "district": "CR0",
+   "status": "complete",
+   "value_gbp": 14000000,
+   "award_gbp": 14000000,
+   "deadline": "2025-08-01T13:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/ab43bde5-7772-4a75-9ed6-978365c105ca",
+   "published": "2026-12-01T11:35:33Z",
+   "stage": [
+    "award"
+   ],
+   "title": "Microsoft Dynamics Licences",
+   "buyer": "SOUTHERN HOUSING",
+   "district": "CR0",
+   "status": "complete",
+   "value_gbp": 1760165.88,
+   "award_gbp": 1760165.88,
+   "deadline": "2026-11-01T12:00:00Z",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/174d353e-1a95-469c-b2eb-d06964a43c95",
+   "published": "2026-12-01T11:05:19Z",
+   "stage": [
+    "award"
+   ],
+   "title": "CO6196: Supply of Refuse Sacks and Compostable Liners",
+   "buyer": "Tower Hamlets",
+   "district": "E1",
+   "status": "complete",
+   "value_gbp": 217056,
+   "award_gbp": 217056,
+   "deadline": "2026-08-03T23:59:00+01:00",
+   "method": "direct"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/b386c34d-ba5d-4249-a378-236a2abf498d",
+   "published": "2026-12-01T10:44:48Z",
    "stage": [],
-   "title": "Procurement of a ventilated diving equipment",
-   "buyer": "Chemonics International, Inc.",
-   "district": "EC1M",
-   "status": "active",
-   "value_gbp": 1,
-   "award_gbp": null,
-   "deadline": "2026-12-04T15:00:00Z",
-   "method": "open"
+   "title": "CPT_25_47 Print and Design Services",
+   "buyer": "National Audit Office",
+   "district": "SW1W",
+   "status": "complete",
+   "value_gbp": 100000,
+   "award_gbp": 100000,
+   "deadline": "2026-02-06T12:00:00Z",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/5793b2d7-cf05-42f2-add7-4acf42d1ae13",
+   "published": "2026-12-01T10:41:32Z",
+   "stage": [
+    "award"
+   ],
+   "title": "Technical advice and support for Agentic AI development",
+   "buyer": "Financial Conduct Authority",
+   "district": "E20",
+   "status": "complete",
+   "value_gbp": 700000,
+   "award_gbp": 499024,
+   "deadline": "2026-09-15T17:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a15fbf82-f2bf-4c28-ace0-a975fdfb2469",
+   "published": "2026-12-01T10:23:08Z",
+   "stage": [
+    "award"
+   ],
+   "title": "Strategic Realignment and Organisational Redesign",
+   "buyer": "Cabinet Office",
+   "district": "SW1A",
+   "status": "complete",
+   "value_gbp": 100000,
+   "award_gbp": 100000,
+   "deadline": "2026-10-23T12:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/11bf3140-cab4-4ef2-9ddf-c4d72473dd3f",
+   "published": "2026-12-01T10:18:37Z",
+   "stage": [
+    "award"
+   ],
+   "title": "THRE0083 Infrastructure Efficiency and Engineering (IEE) Team Technical Advice Call Off Contract - C",
+   "buyer": "DfTc - Department for Transport",
+   "district": "SW1P",
+   "status": "complete",
+   "value_gbp": 500000,
+   "award_gbp": 500000,
+   "deadline": "2026-10-01T12:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/436a5133-2cc6-4286-9a35-94a4217a4b9d",
+   "published": "2026-12-01T10:17:40Z",
+   "stage": [
+    "award"
+   ],
+   "title": "THRE0083 Infrastructure Efficiency and Engineering (IEE) Team Technical Advice Call Off Contract - C",
+   "buyer": "DfTc - Department for Transport",
+   "district": "SW1P",
+   "status": "complete",
+   "value_gbp": 600000,
+   "award_gbp": 600000,
+   "deadline": "2026-10-01T12:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/a154f7a3-3ab0-406f-ad8f-4654799a5640",
+   "published": "2026-12-01T10:16:23Z",
+   "stage": [
+    "award"
+   ],
+   "title": "THRE0083 Infrastructure Efficiency and Engineering (IEE) Team Technical Advice Call Off Contract - A",
+   "buyer": "DfTc - Department for Transport",
+   "district": "SW1P",
+   "status": "complete",
+   "value_gbp": 900000,
+   "award_gbp": 900000,
+   "deadline": "2026-10-01T12:00:00+01:00",
+   "method": "selective"
+  },
+  {
+   "notice": "https://www.contractsfinder.service.gov.uk/Notice/4f2b9269-c8aa-4933-91aa-c9cd0d734167",
+   "published": "2026-12-01T09:38:54Z",
+   "stage": [
+    "award"
+   ],
+   "title": "FPEP Office Furniture",
+   "buyer": "The Mayor and Commonalty and Citizens of the City of London",
+   "district": "EC2P",
+   "status": "complete",
+   "value_gbp": 1768010,
+   "award_gbp": 1768010,
+   "deadline": "2026-08-03T12:00:00+01:00",
+   "method": "selective"
   }
  ]
 }
